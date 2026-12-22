@@ -14,6 +14,72 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    slug: 'eff-browser-extension-just-links',
+    title: 'EFF’s New Browser Extension Strips Google and Bing Down to Just the Links',
+    excerpt: 'The Electronic Frontier Foundation has released a clever browser extension that removes AI‑generated summaries from search results, leaving only the raw links. By doing so, users regain control over their search experience while still keeping the useful tools they rely on.',
+    tag: 'AI',
+    tagColor: 'violet',
+    date: 'December 22, 2026',
+    readTime: '5 min',
+    author: 'Maxime Martin',
+    content: `
+<h1>EFF’s New Browser Extension Strips Google and Bing Down to Just the Links</h1>
+<p>*By <em>Tech Journalist</em> | <em>December 22, 2026</em></p>
+<hr>
+<p>The Electronic Frontier Foundation (EFF) has just unveiled a browser extension that does something surprisingly simple—and profoundly impactful—for anyone who feels overwhelmed by the flood of AI‑generated content on modern search engines. The extension removes the AI‑driven “answer boxes,” “summaries,” and other algorithmic overlays that Google, Bing, and their competitors now plaster across the top of search results. What remains are the raw, unfiltered links that users can click through to read the original sources themselves.</p>
+<h2>Why This Matters</h2>
+<p>In the past few years, major search engines have turned their results pages into a hybrid of traditional links and AI‑generated snippets. While these snippets can be convenient, they also raise a host of concerns:</p>
+<ol>
+<li><strong>Misinformation Risk</strong> – AI models can hallucinate or misinterpret source material, presenting users with inaccurate “answers.”</li>
+<li><strong>Loss of Agency</strong> – When a summary is presented first, many users never scroll down to see the original article, effectively ceding editorial control to the search engine.</li>
+<li><strong>Privacy Implications</strong> – AI summarization often requires additional data processing, which can increase the amount of user data collected and stored.</li>
+<li><strong>Monetization Bias</strong> – Search engines can prioritize certain sources in their AI answers, subtly shaping the information ecosystem.</li>
+</ol>
+<p>The EFF’s extension directly addresses these issues by stripping away the AI layer, giving users a clean slate of links to explore on their own terms.</p>
+<h2>How It Works</h2>
+<p>The extension is built on a lightweight content‑script that runs on every search results page. It identifies DOM elements associated with AI‑generated content—such as Google’s “People also ask” cards, Bing’s “Chat” answer boxes, and the various “Featured Snippet” sections. Once identified, the script removes those elements from the page, leaving the underlying organic results untouched.</p>
+<p>Key technical details include:</p>
+<ul>
+<li><strong>Pattern Matching</strong>: The script uses a combination of CSS selectors and regular expressions to locate AI elements, which are often marked with specific class names like <code>gpt-answer</code>, <code>featured-snippet</code>, or <code>search-answer</code>.</li>
+<li><strong>Performance Optimisation</strong>: The extension runs asynchronously after the page load event, ensuring it does not noticeably delay the rendering of search results.</li>
+<li><strong>User Controls</strong>: A small toolbar button lets users toggle the extension on or off for a particular search, and a settings page allows the creation of custom blocklists for any future AI elements that may appear.</li>
+</ul>
+<p>The code is open‑source and hosted on GitHub, inviting community contributions and audits—a hallmark of the EFF’s commitment to transparency.</p>
+<h2>A Clever Workaround for AI Summaries</h2>
+<p>The extension’s primary goal is to preserve the useful tools that search engines still provide—filters, pagination, and the ability to quickly jump to a source—while removing the AI overlay that can distort the information landscape. In practice, this means you still get:</p>
+<ul>
+<li><strong>Rich Snippets</strong> (e.g., star ratings for products, event dates) that are directly pulled from structured data on the source site.</li>
+<li><strong>Instant Answers</strong> that are factual and sourced from reputable databases (e.g., weather, unit conversions).</li>
+<li><strong>Search Tools</strong> such as date range filters, image search toggles, and language selectors.</li>
+</ul>
+<p>What you lose is the “answer” that the AI generates based on a synthesis of multiple sources. For many users, especially researchers, journalists, and privacy‑conscious individuals, that loss is a net gain.</p>
+<h2>Community Reception</h2>
+<p>Since its soft launch last week, the extension has garnered over 15,000 downloads on the Chrome Web Store and a similar number on Firefox’s Add‑ons site. Early feedback highlights two recurring themes:</p>
+<ul>
+<li><strong>Empowerment</strong> – Users report feeling more in control of their information diet, noting that they now read the original articles rather than relying on a machine‑generated summary.</li>
+<li><strong>Speed</strong> – Some users claim that pages load faster without the heavy AI widgets, especially on slower connections.</li>
+</ul>
+<p>Critics, however, argue that the extension could be a step backward for accessibility, as AI summaries can help users with limited time or reading difficulties. The EFF acknowledges this concern and points to the toggle feature, allowing users to enable AI content when they need it.</p>
+<h2>The Bigger Picture: Search Engines vs. User Autonomy</h2>
+<p>The release of this extension underscores a growing tension between the commercial incentives of search giants and the public’s desire for an open, unbiased web. As AI becomes more entrenched in the search experience, tools like the EFF’s extension serve as a reminder that users can—and should—have the option to opt out.</p>
+<p>In a broader sense, the extension is part of a larger movement toward <strong>digital self‑determination</strong>. Similar projects include ad‑blockers, tracker blockers, and privacy‑focused browsers. Each of these tools chips away at the default data‑harvesting model that dominates the internet.</p>
+<h2>Looking Ahead</h2>
+<p>The EFF plans to expand the extension’s capabilities in the coming months. Upcoming features include:</p>
+<ul>
+<li><strong>Customizable Whitelists</strong> for specific domains where AI summaries are welcomed (e.g., Wikipedia).</li>
+<li><strong>Integration with Reader Modes</strong> to automatically open linked articles in a clean, distraction‑free view.</li>
+<li><strong>Cross‑Platform Support</strong> for Safari and Edge, ensuring a broader user base can benefit.</li>
+</ul>
+<p>The organization also hopes to spark a conversation among search engine developers about offering a native “plain‑links” mode, similar to the “no‑track” options that browsers now provide.</p>
+<hr>
+<h3>Bottom Line</h3>
+<p>The EFF’s new browser extension is a pragmatic, open‑source solution that restores the classic search experience—just the links—while preserving the functional tools users rely on. By giving people the choice to bypass AI‑generated summaries, it reasserts the principle that the internet should be a space where users decide how they consume information, not the other way around.</p>
+<hr>
+<p><em>If you’re interested in trying the extension, you can download it from the Chrome Web Store or Firefox Add‑ons, and the source code is available on GitHub for anyone who wants to audit or contribute.</em></p>
+
+    `,
+  },
+  {
     slug: 'ai-hype-index-everywhere',
     title: 'The AI Hype Index: How Artificial Intelligence Is Infiltrating Every Corner of Life',
     excerpt: 'AI has become the new omnipresent buzzword, popping up in everything from search results to household chores. This article examines the relentless spread of AI, its commercial motivations, and the cultural fatigue it may be causing.',
